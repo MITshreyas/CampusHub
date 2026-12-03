@@ -76,7 +76,10 @@ jobs:
       - name: ESLint
         run: npx eslint .
 
-      - name: TypeScript check
+      - name: Generate Next.js types
+        run: npx next typegen
+
+      - name: TypeScript validation
         run: npx tsc --noEmit
 
       - name: Production build
